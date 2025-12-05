@@ -1,0 +1,20 @@
+body {
+background: #fa3e00;
+background: linear-gradient(90deg, rgba(250, 62, 0, 1) 0%, rgba(0, 136, 255, 1) 70%, rgba(237, 221, 83, 1) 100%);
+font-size: xx-large;}
+
+.indie-flower-regular {
+  font-family: "Indie Flower"
+}
+
+.italianno-regular {
+ font-family: "Italianno"}
+
+ .nothing-you-could-do-regular {
+  font-family: "Nothing You Could Do"}
+
+  .patua-one-regular {
+  font-family: "Patua One"}
+
+  .inconsolata {
+  font-family: "Inconsolata"}
